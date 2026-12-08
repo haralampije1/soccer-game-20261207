@@ -32,3 +32,7 @@ node serve.ts
 [![reward](https://make.fun/badge/best-soccer-game-20261207-1600/haralampije1/soccer-game-20261207/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Built for [make.fun](https://make.fun) bounty.
+
+## Changelog
+
+- v1.1: Updated main.ts with soccer-specific comments and compacted dossier refusal code.
